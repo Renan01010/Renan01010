@@ -45,11 +45,11 @@
 
 ## 📊 Estatísticas do GitHub
 
-<div align="center">
 
-<img src="./profile/stats.svg" alt="Estatísticas do GitHub" width="100%"/>
+## 🐍 Minhas Contribuições
 
-</div>
+![Snake animation](https://raw.githubusercontent.com/Renan01010/Renan01010/output/github-contribution-grid-snake.svg)
+
 
 ---
 
